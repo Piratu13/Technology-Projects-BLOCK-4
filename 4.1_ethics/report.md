@@ -13,7 +13,7 @@
 - **Case title:** `CASE-3`
 - **One-sentence summary:**
   
-HomeSphere must decide how to respond to a police request for smart-home
+  HomeSphere must decide how to respond to a police request for smart-home
 audio logs while considering legal obligations, family privacy, and trust.
 
 - **Key context & facts (bullet points):**
