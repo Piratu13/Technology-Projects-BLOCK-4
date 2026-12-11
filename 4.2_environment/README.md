@@ -135,12 +135,6 @@ coverage were identified in this review. This limits assessment
 of its present environmental performance. Missing disclosure
 should not be interpreted as evidence of low environmental impact.
 
-10. Twitter (2021). Introducing Twitter’s Global Impact Report.
-    https://blog.x.com/en/company/introducing-twitters-global-impact-report
-
-11. Twitter (2019). Taking steps toward sustainability this Earth Day.
-    https://blog.x.com/en_us/topics/company/2019/taking-steps-toward-sustainability-this-earth-day
-
 ### 3.2 Operational realities & carbon‑aware opportunities 
 
 X supports workloads including personalised feed recommendations,
@@ -156,12 +150,6 @@ completion deadlines, while live feeds, messaging and safety-critical
 processing remain responsive. This could reduce location-based
 electricity emissions without delaying normal user interactions;
 actual savings would require measurement.
-
-12. X (n.d.). X's Recommendation Algorithm.
-    https://github.com/twitter/the-algorithm
-
-13. Google Cloud (n.d.). Optimize resource usage for sustainability.
-    https://docs.cloud.google.com/architecture/framework/sustainability/optimize-resource-usage
 
 ### 3.3 Water awareness 
 
